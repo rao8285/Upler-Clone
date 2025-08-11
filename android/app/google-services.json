@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "606023362402",
+    "project_id": "vakmangids-e2820",
+    "storage_bucket": "vakmangids-e2820.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606023362402:android:cadb9be0bca6854357ee3b",
+        "android_client_info": {
+          "package_name": "com.leads.vakmangids"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "606023362402-ba6ovcccgupt8b2bdp9ipiuk2o1m1raf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.leads.vakmangids",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "606023362402-6q2tklao0nedhsku03p5cerqnkmpt7k5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwjgSQPpxOQN7Ttpju5okC3qz75PBMqVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "606023362402-6q2tklao0nedhsku03p5cerqnkmpt7k5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "606023362402-6qh4crqsr4bcmrenln8dr3rshv05q9ad.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.leads.Vakmangids",
+                "app_store_id": "6453763404"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

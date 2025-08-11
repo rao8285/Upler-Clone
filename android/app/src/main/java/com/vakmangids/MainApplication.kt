@@ -1,4 +1,4 @@
-package com.vakmangids
+package com.leads.vakmangids
 
 import android.app.Application
 import com.facebook.react.PackageList
